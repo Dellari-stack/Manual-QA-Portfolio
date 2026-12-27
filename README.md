@@ -34,4 +34,4 @@ Certificates confirming the completion of educational programs, training courses
 
 This portfolio will be continuously updated and expanded as I acquire new knowledge, complete practical assignments, and gain commercial experience.
 
-**Core principle:** continuous learning, practical application of knowledge, and a consistent commitment to improving the quality of my work.
+**Core principle:** continuous learning, practical application of knowledge, and a consistent commitment to improving the quality of my work.Hello world
